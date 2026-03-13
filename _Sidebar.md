@@ -1,4 +1,4 @@
-﻿### 🗺️ Navigation
+### 🗺️ Navigation
 
 - [[Home]]
 - [[Main Repository | https://github.com/forma-norden/linkedin-ads-campaign-playbook]]
@@ -23,4 +23,3 @@
 - [[Ecosystem Connectivity | ECOSYSTEM]]
 - [[Forma Nôrden Library | https://github.com/forma-norden]]
 - [[GTM Engineering Blog | https://formanorden.com/blog/]]
-
