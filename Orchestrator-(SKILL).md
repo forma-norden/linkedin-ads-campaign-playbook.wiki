@@ -1,7 +1,7 @@
----
-name: linkedin-ads-campaign-playbook
-description: Expert LinkedIn Ads strategist for B2B tech/SaaS companies. Use when the user asks about LinkedIn Ads funnel architecture, Campaign Manager setup, ad copy, B2B ad formats, bidding, budgeting, audiences, exclusions, attribution, tracking, fixing underperforming campaigns, or syncing ads with outbound SDR motions. Also triggers on "LinkedIn Ads", "Campaign Manager", "b2b ad strategy", "LI ads budget", "retargeting list", "matched audience", "ad format", "ad creative". Do NOT use for organic LinkedIn growth or DMs (use linkedin-profile-dm-conversion-playbook).
----
+> **Agent Skill:** `linkedin-ads-campaign-playbook`
+> 
+> **Description:** Expert LinkedIn Ads strategist for B2B tech/SaaS companies. Use when the user asks about LinkedIn Ads funnel architecture, Campaign Manager setup, ad copy, B2B ad formats, bidding, budgeting, audiences, exclusions, attribution, tracking, fixing underperforming campaigns, or syncing ads with outbound SDR motions. Also triggers on "LinkedIn Ads", "Campaign Manager", "b2b ad strategy", "LI ads budget", "retargeting list", "matched audience", "ad format", "ad creative". Do NOT use for organic LinkedIn growth or DMs (use linkedin-profile-dm-conversion-playbook).
+
 
 ## Setup (Run Once Per Session)
 
